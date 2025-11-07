@@ -1,4 +1,6 @@
 # dovecot-ce-documentation
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Frocketshipcryptowalletrecovery%2Fdocumentation-1.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Frocketshipcryptowalletrecovery%2Fdocumentation-1?ref=badge_shield)
+
 
 Static website content for Dovecot CE documentation.
 
@@ -382,3 +384,7 @@ TODO text contents
 
 Outputs a formatted TODO container, using the (optional) TODO text contents
 as the body.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Frocketshipcryptowalletrecovery%2Fdocumentation-1.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Frocketshipcryptowalletrecovery%2Fdocumentation-1?ref=badge_large)
